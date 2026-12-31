@@ -75,7 +75,7 @@ policy. An HTTPS page does not inherit authorization by copying this widget.
 No service settings were changed for this task. Successful public reads or an
 OPTIONS response do not prove signed POST access.
 
-For Agency GitHub Pages, the origin is `https://a-decent-agency.github.io`
+For Agency GitHub Pages, the origin is `https://decentagency.space`
 (the `/DVert/` path is not part of the origin). Also authorize the **actual
 HTTPS product ENS access origin(s)** used by the host, for example
 `https://dvert.decentagency.eth` when directly served, or
